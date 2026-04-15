@@ -1,0 +1,29 @@
+WORKSHOP REPORT - DAY 1
+Generated on: 2026-04-15 12:59:08.816111
+==================================================
+
+File: 1.ipynb
+Size: 230574 bytes
+Lines: 449
+----------------------------------------
+File: d1.py
+Size: 116 bytes
+Lines: 6
+----------------------------------------
+File: employees.csv
+Size: 145 bytes
+Lines: 6
+----------------------------------------
+File: Firstcode.py
+Size: 0 bytes
+Lines: 0
+----------------------------------------
+File: student.csv
+Size: 143 bytes
+Lines: 6
+----------------------------------------
+
+SUMMARY
+==================================================
+Total Files: 5
+Total Lines of Code: 467
